@@ -1,6 +1,6 @@
 # Registry Sync Evidence
 
 Implementation commit scanned: 575095e020c7e455a17c39eb7b2e13d54c2202d6
-Scanned at: 2026-12-13T10:01:42.976753+00:00
+Scanned at: 2026-12-14T01:58:58.303921+00:00
 
 Generated inventories are source-derived and do not constitute live-provider certification.
